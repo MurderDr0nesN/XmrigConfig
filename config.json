@@ -218,7 +218,7 @@
         {
             "algo": "rx/0",
             "coin": null,
-            "url": "bore.pub:42858",
+            "url": "stratum+ssl://rx.unminable.com:443",
             "user": "SD_N404_.Billy#U-8ODHGO",
             "pass": "x",
             "rig-id": "Billy",
